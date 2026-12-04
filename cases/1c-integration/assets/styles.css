@@ -1384,3 +1384,14 @@ html{scroll-behavior:smooth}body{background:#fff;color:#172b41}
 .integration-case .focus-content .process-summary{font-size:16px;line-height:1.6;color:var(--case-muted);max-width:850px;margin-top:22px}
 @media(max-width:1000px){.process-route{gap:20px}.process-route li{font-size:16px}}
 @media(max-width:650px){.process-route{grid-template-columns:1fr;gap:20px}.process-route li{font-size:18px;padding:0}.process-route li:not(:last-child):after{content:'↓';position:static;display:block;font-size:14px;line-height:1;margin-top:8px}.integration-case .focus-content .process-summary{font-size:16px;margin-top:20px}}
+
+/* Arrows occupy their own columns and stay centered between labels. */
+.process-route{grid-template-columns:max-content minmax(24px,1fr) max-content minmax(24px,1fr) max-content minmax(24px,1fr) max-content;column-gap:12px;row-gap:0;align-items:center}
+.process-route li{display:contents}
+.process-route li:not(:last-child):after{content:none;display:none}
+.route-label{font-size:18px;font-weight:600;line-height:1.4;color:var(--case-ink);white-space:nowrap}
+.route-arrow{display:block;width:24px;height:24px;justify-self:center;align-self:center;color:#7e99ad}
+@media(max-width:1200px){.route-label{font-size:16px}.process-route{column-gap:8px}}
+@media(max-width:1000px){.process-route{display:flex;flex-direction:column;align-items:flex-start;gap:0}.process-route li{display:flex;flex-direction:column;align-items:flex-start;gap:0;padding:0}.route-label{font-size:18px;white-space:normal}.route-arrow{width:20px;height:20px;transform:rotate(90deg);margin:10px 0;align-self:flex-start}}
+
+@media(max-width:1400px){.route-label{font-size:16px}.process-route{column-gap:8px}}@media(max-width:1300px){.process-route{display:flex;flex-direction:column;align-items:flex-start;gap:0}.process-route li{display:flex;flex-direction:column;align-items:flex-start;gap:0;padding:0}.route-label{font-size:18px;white-space:normal}.route-arrow{width:20px;height:20px;transform:rotate(90deg);margin:10px 0;align-self:flex-start}}
