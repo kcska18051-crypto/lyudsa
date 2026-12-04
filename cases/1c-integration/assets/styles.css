@@ -1376,3 +1376,11 @@ html{scroll-behavior:smooth}body{background:#fff;color:#172b41}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
 .integration-case .focus-content .process-support{margin-top:24px}.integration-case .focus-content .architecture-caption{margin-top:18px;font-size:14px}
+
+/* Compact process block */
+.process-route{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;margin:0;padding:0}
+.process-route li{position:relative;color:var(--case-ink);font-size:18px;font-weight:600;line-height:1.4;padding-right:17px}
+.process-route li:not(:last-child):after{content:'→';position:absolute;right:-15px;top:0;color:#7e99ad;font-size:18px;font-weight:400}
+.integration-case .focus-content .process-summary{font-size:16px;line-height:1.6;color:var(--case-muted);max-width:850px;margin-top:22px}
+@media(max-width:1000px){.process-route{gap:20px}.process-route li{font-size:16px}}
+@media(max-width:650px){.process-route{grid-template-columns:1fr;gap:20px}.process-route li{font-size:18px;padding:0}.process-route li:not(:last-child):after{content:'↓';position:static;display:block;font-size:14px;line-height:1;margin-top:8px}.integration-case .focus-content .process-summary{font-size:16px;margin-top:20px}}
