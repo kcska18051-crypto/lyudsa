@@ -1376,3 +1376,15 @@ html{scroll-behavior:smooth}body{background:#fff;color:#172b41}
 @media (max-width: 900px) {
   .integration-options-grid { grid-template-columns: minmax(0, 1fr); }
 }
+
+/* Share heading, diagram and caption tracks between cards in each row. */
+@media (min-width: 901px) {
+  .case-editorial .integration-options-grid .editorial-figure {
+    display: grid;
+    grid-row: span 3;
+    grid-template-rows: subgrid;
+  }
+  .integration-options-grid .editorial-figure figcaption {
+    margin-top: 0;
+  }
+}
