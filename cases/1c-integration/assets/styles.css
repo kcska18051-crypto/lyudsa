@@ -1273,7 +1273,7 @@ html{scroll-behavior:smooth}body{background:#fff;color:#172b41}
 @media(max-width:650px){.integration-case .case-hero h1{font-size:32px!important;line-height:1.1!important}.integration-art{right:-210px;top:100px}.integration-case .case-meta{gap:22px}.integration-case .case-meta dd{font-size:15px}}
 
 /* Article layout */
-.case-editorial{max-width:780px;margin-inline:auto;padding-block:clamp(36px,5vw,70px)}
+.case-editorial{padding-block:clamp(36px,5vw,70px)}
 .case-editorial p{font-size:17px;line-height:1.7;color:#40566b;margin:0 0 16px}
 .case-editorial .article-lead{font-size:19px;color:#172b41}
 .case-editorial section{margin-top:36px;padding-top:30px;border-top:1px solid #dce5ed}
