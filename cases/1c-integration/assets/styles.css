@@ -1410,3 +1410,30 @@ html{scroll-behavior:smooth}body{background:#fff;color:#172b41}
   .editorial-steps li { flex-direction: column; align-items: flex-start; gap: 4px; }
   .editorial-steps li:not(:last-child)::after { content: '↓' / ''; }
 }
+
+.case-editorial .editorial-contact-note {
+  margin: 10px 0 0;
+  font-size: 15px;
+}
+@media (max-width: 650px) {
+  .editorial-inputs-compact {
+    gap: 0;
+    padding: 3px 12px;
+    border: 1px solid #dce5ed;
+    border-radius: 8px;
+    background: #fff;
+  }
+  .editorial-inputs-compact li {
+    display: grid;
+    grid-template-columns: minmax(0, .95fr) minmax(0, 1.05fr);
+    gap: 8px;
+    align-items: baseline;
+    padding: 7px 0;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    font-size: 14px;
+    overflow-wrap: anywhere;
+  }
+  .editorial-inputs-compact li + li { border-top: 1px solid #dce5ed; }
+}
