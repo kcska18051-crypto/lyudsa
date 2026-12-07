@@ -48,35 +48,67 @@
 <section><h2>Что можем настроить</h2>
 <h3>Данные из нескольких источников</h3>
 <p>Из 1С — наименования, цены и остатки. С сайтов поставщиков — изображения, описания и характеристики. Можем разработать парсинг: автоматический сбор информации для карточек. Если источники ещё не выбраны, поможем их определить и оценим возможность получения данных.</p>
-<figure class="editorial-figure">
-  <div class="editorial-flow">
-    <ul class="editorial-inputs" role="list">
-      <li><strong>1С</strong><span>Наименования, цены и остатки</span></li>
-      <li><strong>Поставщик А</strong><span>Изображения товаров</span></li>
-      <li><strong>Поставщик Б</strong><span>Описания и характеристики</span></li>
-    </ul>
-    <div class="editorial-flow-arrow" aria-hidden="true">→</div>
-    <div class="editorial-output"><strong>Каталог сайта</strong><span>Данные объединяются в карточках товаров</span></div>
-  </div>
-  <figcaption>Пример обмена с несколькими источниками</figcaption>
-</figure>
 <h3>Каталог, удобный покупателю</h3>
 <p>Создадим структуру разделов на сайте и настроим соответствия с данными 1С. Для этого не обязательно перестраивать всю учётную базу. Правила сохраняются и используются при следующих обменах; для новых категорий их дополняем.</p>
-<figure class="editorial-figure">
-  <table class="editorial-map">
-    <thead><tr><th scope="col">Группа в 1С</th><th scope="col">Раздел на сайте</th></tr></thead>
-    <tbody>
-      <tr><td>Электроинструмент</td><td><span aria-hidden="true">→</span> Инструменты / Электроинструмент</td></tr>
-      <tr><td>Свёрла и биты</td><td><span aria-hidden="true">→</span> Оснастка / Свёрла и биты</td></tr>
-    </tbody>
-  </table>
-  <figcaption>Пример сопоставления групп и разделов</figcaption>
-</figure>
 <h3>Размеры и цвета в одной карточке</h3>
 <p>Можем объединить варианты товара: например, размеры одежды 42, 44, 46 и 48 или разные цвета краски. Покупатель выбирает нужный вариант в одной карточке и видит его цену и наличие. Настроим связь вариантов с данными 1С и обновление цен и остатков для каждого из них. В 1С-Битрикс такая организация товаров называется торговыми предложениями.</p>
 <h3>Обмен в обе стороны</h3>
 <p>Можем настроить передачу заказов с сайта в 1С и статусов обратно. Состав данных и частоту обновления согласуем под ваши процессы. Подключаемся с нуля, исправляем существующий обмен или расширяем его возможности.</p>
-<p>Это лишь малая часть возможных сценариев. Можем сочетать разные источники данных и правила обмена в одной интеграции. Расскажите, как устроена ваша работа и какой результат нужен: обсудим подходящий формат, даже если вы не нашли свою задачу в этом списке.</p>
+</section>
+<section class="integration-options" aria-labelledby="integration-options-title">
+  <h2 id="integration-options-title">Варианты интеграции</h2>
+  <div class="integration-options-grid">
+    <figure class="editorial-figure">
+      <h3>Один источник → один каталог</h3>
+      <div class="editorial-flow">
+        <ul class="editorial-inputs" role="list">
+          <li><strong>1С</strong><span>Номенклатура, цены и остатки</span></li>
+        </ul>
+        <div class="editorial-flow-arrow" aria-hidden="true">→</div>
+        <div class="editorial-output"><strong>Каталог сайта</strong></div>
+      </div>
+      <figcaption>Подходит, когда все данные для публикации уже есть в 1С.</figcaption>
+    </figure>
+    <figure class="editorial-figure">
+      <h3>Два источника → один каталог</h3>
+      <div class="editorial-flow">
+        <ul class="editorial-inputs" role="list">
+          <li><strong>1С</strong><span>Наименования, цены и остатки</span></li>
+          <li><strong>Поставщик</strong><span>Фотографии и описания</span></li>
+        </ul>
+        <div class="editorial-flow-arrow" aria-hidden="true">→</div>
+        <div class="editorial-output"><strong>Карточки товаров на сайте</strong></div>
+      </div>
+      <figcaption>Подходит, когда учёт ведётся в 1С, а фото и описания есть у поставщика.</figcaption>
+    </figure>
+    <figure class="editorial-figure">
+      <h3>Несколько источников → один каталог</h3>
+      <div class="editorial-flow">
+        <ul class="editorial-inputs" role="list">
+          <li><strong>1С</strong><span>Цены и остатки</span></li>
+          <li><strong>Поставщик А</strong><span>Фотографии</span></li>
+          <li><strong>Поставщик Б</strong><span>Описания</span></li>
+          <li><strong>Поставщик В</strong><span>Характеристики</span></li>
+        </ul>
+        <div class="editorial-flow-arrow" aria-hidden="true">→</div>
+        <div class="editorial-output"><strong>Единый каталог сайта</strong></div>
+      </div>
+      <figcaption>Подходит, когда данные о товаре разрознены и их нужно сопоставить перед публикацией.</figcaption>
+    </figure>
+    <figure class="editorial-figure">
+      <h3>Номенклатура из 1С → своя структура на сайте</h3>
+      <div class="editorial-flow">
+        <ul class="editorial-inputs" role="list">
+          <li><strong>1С</strong><span>Папка с товарами для сайта</span></li>
+          <li><strong>Правила распределения</strong><span>Соответствия между группами и разделами</span></li>
+        </ul>
+        <div class="editorial-flow-arrow" aria-hidden="true">→</div>
+        <div class="editorial-output"><strong>Разделы каталога сайта</strong></div>
+      </div>
+      <figcaption>Подходит, когда структура 1С неудобна покупателям. Разделы сайта можно настроить без перестройки учётной базы.</figcaption>
+    </figure>
+  </div>
+  <p>Это лишь малая часть возможных сценариев. Можем сочетать разные источники данных и правила обмена в одной интеграции. Расскажите, как устроена ваша работа и какой результат нужен: обсудим подходящий формат, даже если вы не нашли свою задачу в этом списке.</p>
 </section>
 <section><h2>Помогаем на каждом этапе</h2>
 <ol class="editorial-steps" aria-label="Этапы интеграции" role="list">
